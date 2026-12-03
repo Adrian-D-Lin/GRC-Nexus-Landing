@@ -62,7 +62,9 @@
     .founder { background:var(--grey); }
     .founder-note { border-left:2px solid var(--gold); padding-left:26px; margin-top:28px; color:var(--slate); }
     .product { background:var(--warp); }
-    .product-header { display:flex; align-items:flex-start; justify-content:space-between; gap:24px; }
+    .product-header { display:flex; flex-wrap:wrap; align-items:flex-start; justify-content:space-between; gap:24px; }
+    .product-header > div { min-width:0; }
+    .product-header h2 { overflow-wrap:anywhere; }
     .tag { display:inline-block; padding:5px 10px; border:1px solid rgba(49,82,116,.4); border-radius:30px; color:var(--slate); font-size:12px; font-weight:650; white-space:nowrap; }
     .product-panel { margin-top:40px; background:var(--grey); border:1px solid var(--line); padding:clamp(26px,4vw,50px); display:grid; grid-template-columns:1fr 1fr; gap:50px; }
     .product-panel h3 { font-family:Georgia,serif; font-size:1.8rem; font-weight:400; line-height:1.2; }
