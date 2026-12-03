@@ -30,6 +30,8 @@ Status colours are primarily backgrounds; check the text colour on each actual f
 
 Use Classic Navy on Soft Grey, or Soft Grey on Classic Navy, as the default body-text pair. Not every supporting colour meets normal-text contrast on every surface; test real combinations and interactive states.
 
+The website offers a visitor-controlled light/dark switch. Dark is the default when no preference is saved. Light mode uses the navy-and-gold logo on light surfaces; dark mode uses the Soft Grey-and-navy logo on dark surfaces. Theme preferences are stored locally in the visitor's browser when storage is available.
+
 ## Scope and outstanding decisions
 
 The detailed logo may be used at small sizes with loss of fine detail accepted; a simplified mark is deferred. Typography, data-visualisation colours and print-specific decisions are deferred. Print files and colour conversions require their own production review. Do not claim that an on-screen gold gradient is metallic ink.

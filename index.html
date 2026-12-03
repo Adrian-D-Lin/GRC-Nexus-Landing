@@ -10,13 +10,16 @@
   <meta property="og:type" content="website">
   <title>Yggdrasi — A clearer path through complexity</title>
   <link rel="icon" href="public/assets/brand/yggdrasi-light.svg" type="image/svg+xml">
+  <script>
+    try { if (localStorage.getItem('yggdrasi-theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch (_) {}
+  </script>
   <style>
     :root { color-scheme: light; --navy:#0B1D36; --grey:#ECEBE8; --harbor:#1C3555; --slate:#315274; --steel:#58718D; --pale:#BACBD9; --crow:#162229; --warp:#E9F2F2; --gold:#DAA520; --vivid:#EFBF04; --line:rgba(11,29,54,.16); }
     * { box-sizing:border-box; }
     html { scroll-behavior:smooth; }
     body { margin:0; background:var(--grey); color:var(--navy); font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
     a { color:inherit; }
-    a:focus-visible { outline:3px solid var(--gold); outline-offset:4px; }
+    a:focus-visible, button:focus-visible { outline:3px solid var(--gold); outline-offset:4px; }
     .wrap { width:min(1180px,calc(100% - 48px)); margin:auto; }
     .skip { position:absolute; top:-100px; left:18px; z-index:10; padding:10px 14px; background:var(--grey); color:var(--navy); }
     .skip:focus { top:12px; }
@@ -29,6 +32,8 @@
     .navlinks a { text-decoration:none; color:var(--grey); }
     .navlinks a:hover,.text-link:hover { text-decoration:underline; text-underline-offset:5px; }
     .navlinks .nav-cta { border:1px solid var(--pale); border-radius:4px; padding:9px 17px; }
+    .theme-toggle { font:inherit; color:var(--grey); background:transparent; border:1px solid var(--pale); border-radius:4px; padding:9px 14px; cursor:pointer; }
+    .theme-toggle:hover { background:var(--harbor); }
     .hero { overflow:hidden; background:var(--navy); color:var(--grey); }
     .hero-grid { min-height:620px; display:grid; grid-template-columns:1fr .9fr; gap:55px; align-items:center; padding:70px 0 80px; }
     .eyebrow { display:flex; align-items:center; gap:12px; color:var(--gold); font-size:12px; font-weight:700; letter-spacing:.18em; text-transform:uppercase; }
@@ -77,6 +82,24 @@
     footer { background:var(--crow); color:var(--pale); font-size:13px; }
     .footer { padding:34px 0; display:flex; justify-content:space-between; gap:24px; flex-wrap:wrap; }
     .footer strong { color:var(--grey); letter-spacing:.06em; }
+    html[data-theme="light"] .topbar { background:var(--grey); color:var(--navy); border-color:var(--line); }
+    html[data-theme="light"] .navlinks a { color:var(--navy); }
+    html[data-theme="light"] .navlinks .nav-cta, html[data-theme="light"] .theme-toggle { border-color:var(--slate); color:var(--navy); }
+    html[data-theme="light"] .theme-toggle:hover { background:var(--warp); }
+    html[data-theme="light"] .hero { background:var(--grey); color:var(--navy); }
+    html[data-theme="light"] .hero p, html[data-theme="light"] .eyebrow { color:var(--slate); }
+    html[data-theme="light"] .hero-art::before { border-color:rgba(49,82,116,.25); }
+    html[data-theme="light"] .button-light { background:var(--navy); color:var(--grey); }
+    html[data-theme="light"] .button-light:hover { background:var(--harbor); }
+    html[data-theme="light"] .button-outline { color:var(--navy); border-color:var(--slate); }
+    html[data-theme="light"] .button-outline:hover { background:var(--warp); }
+    html[data-theme="light"] .vision { background:var(--warp); color:var(--navy); }
+    html[data-theme="light"] .vision .section-label, html[data-theme="light"] .vision p { color:var(--slate); }
+    html[data-theme="light"] .vision-step h3 { color:var(--navy); }
+    html[data-theme="light"] .vision-steps, html[data-theme="light"] .vision-step + .vision-step { border-color:rgba(49,82,116,.3); }
+    html[data-theme="light"] footer { background:var(--warp); color:var(--slate); }
+    html[data-theme="light"] .footer strong { color:var(--navy); }
+    html[data-theme="light"] a:focus-visible, html[data-theme="light"] button:focus-visible { outline-color:var(--navy); }
     @media(max-width:760px) { .wrap { width:min(100% - 36px,1180px); } .nav { padding:14px 0; align-items:flex-start; } .identity img { width:46px;height:46px; } .identity span { font-size:16px; } .navlinks { gap:12px 18px; justify-content:flex-end; } .navlinks .nav-cta { padding:5px 10px; } .hero-grid { min-height:auto; grid-template-columns:1fr; padding:68px 0 55px; gap:30px; } .hero-art img { width:min(75%,320px); } .hero-art::before { width:min(85%,350px); } .intro-inner,.split,.product-panel { grid-template-columns:1fr; gap:20px; } section.content { padding:72px 0; } .vision-steps { grid-template-columns:1fr; } .vision-step + .vision-step { border-left:0; border-top:1px solid rgba(186,203,217,.3); margin-top:25px; padding:25px 0 0; } .contact { padding:72px 0; } .contact-inner { align-items:flex-start; flex-direction:column; } }
     @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
   </style>
@@ -85,15 +108,15 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="topbar">
     <div class="wrap nav">
-      <a class="identity" href="#top" aria-label="Yggdrasi home"><img src="public/assets/brand/yggdrasi-dark.svg" alt=""><span>YGGDRASI</span></a>
-      <nav class="navlinks" aria-label="Main navigation"><a href="#about">About</a><a href="#regobligation">RegObligation</a><a href="#vision">Vision</a><a class="nav-cta" href="#contact">Get in touch</a></nav>
+      <a class="identity" href="#top" aria-label="Yggdrasi home"><img src="public/assets/brand/yggdrasi-dark.svg" data-theme-logo alt=""><span>YGGDRASI</span></a>
+      <nav class="navlinks" aria-label="Main navigation"><a href="#about">About</a><a href="#regobligation">RegObligation</a><a href="#vision">Vision</a><a class="nav-cta" href="#contact">Get in touch</a><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme" hidden>Light mode</button></nav>
     </div>
   </header>
   <main id="main">
     <section id="top" class="hero" aria-labelledby="hero-title">
       <div class="wrap hero-grid">
         <div><div class="eyebrow">Adrian Lin · Founder, Yggdrasi</div><h1 id="hero-title">A clearer path through complexity.</h1><p>After two decades working across risk, audit and governance, I am building Yggdrasi to help GRC professionals make sense of complexity, starting with regulatory obligations.</p><div class="hero-actions"><a class="button button-light" href="#regobligation">Explore RegObligation</a><a class="button button-outline" href="#about">The story behind Yggdrasi</a></div></div>
-        <div class="hero-art"><img src="public/assets/brand/yggdrasi-dark.svg" alt="Yggdrasi tree and circuit logo" width="470" height="470"></div>
+        <div class="hero-art"><img src="public/assets/brand/yggdrasi-dark.svg" data-theme-logo alt="Yggdrasi tree and circuit logo" width="470" height="470"></div>
       </div>
     </section>
     <div class="intro"><div class="wrap intro-inner"><div class="section-label">A considered beginning</div><p>Good decisions begin with understanding how obligations, people and processes connect.</p></div></div>
@@ -103,5 +126,27 @@
     <section id="contact" class="contact"><div class="wrap contact-inner"><div><div class="section-label">Start a conversation</div><h2>Interested in where this is going?</h2></div><a class="button button-navy" href="mailto:contact.us@yggdrasi.com?subject=Yggdrasi%20enquiry">Get in touch</a></div></section>
   </main>
   <footer><div class="wrap footer"><div><strong>YGGDRASI</strong><br>Adrish Holdings Pte Ltd · UEN 202631108D</div><div>Governance, risk and compliance, considered together.<br>Yggdrasi does not provide legal advice, statutory certification or regulatory compliance endorsements.</div></div></footer>
+  <script>
+    (() => {
+      const button = document.getElementById('theme-toggle');
+      const logos = document.querySelectorAll('[data-theme-logo]');
+      const themeColor = document.querySelector('meta[name="theme-color"]');
+      const applyTheme = (theme) => {
+        const light = theme === 'light';
+        document.documentElement.dataset.theme = light ? 'light' : 'dark';
+        logos.forEach((logo) => { logo.src = `public/assets/brand/yggdrasi-${light ? 'light' : 'dark'}.svg`; });
+        button.textContent = light ? 'Dark mode' : 'Light mode';
+        button.setAttribute('aria-label', light ? 'Switch to dark theme' : 'Switch to light theme');
+        themeColor.setAttribute('content', light ? '#ECEBE8' : '#0B1D36');
+      };
+      applyTheme(document.documentElement.dataset.theme);
+      button.hidden = false;
+      button.addEventListener('click', () => {
+        const next = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
+        applyTheme(next);
+        try { localStorage.setItem('yggdrasi-theme', next); } catch (_) {}
+      });
+    })();
+  </script>
 </body>
 </html>
