@@ -1,5 +1,5 @@
 // ==========================================================================
-// GRC NEXUS — Interactive Landing Page Script
+// YGGDRASI GRC — Interactive Landing Page Script
 // ==========================================================================
 
 const SAMPLE_DIRECTIVE_626 = `STATUTORY NOTICE 626 (AMENDMENT 2026) / FINCEN CROSS-BORDER DIRECTIVE
@@ -17,9 +17,9 @@ Rolling daily velocity monitoring must detect structured transactions designed t
 
 const SAMPLE_LEGAL_MEMO = `CONFIDENTIAL PRIVILEGED LEGAL MEMORANDUM
 TO: Compliance Committee & Head of Risk, GlobalPay Pte Ltd
-SUBJECT: Scope Assessment on VISA Settlement & PayPal Merchant Rails
+SUBJECT: Scope Assessment on Card Network Settlement & Merchant Wallet Rails
 
-Counsel confirms that merchant e-wallet withdrawals via PayPal partner gateways (P-102) and international card acquiring via VISA network (P-101) directly satisfy the statutory definition of money transfer services under Section 2.1. Immediate sanctions screening and PEP controls are mandatory before settlement clearance.`
+Counsel confirms that merchant e-wallet withdrawals via third-party wallet gateways (P-102) and international card acquiring via a card network (P-101) directly satisfy the statutory definition of money transfer services under Section 2.1. Immediate sanctions screening and PEP controls are mandatory before settlement clearance.`
 
 document.addEventListener("DOMContentLoaded", () => {
   const regInput = document.getElementById("input-reg")

@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>GRC Nexus — Turn Statutory Directives into Instant Control Mapping</title>
-  <meta name="description" content="Deterministic, on-premise AI compliance architecture that ingests statutory AML directives and maps them to your processes, controls and audit gaps in minutes.">
+  <title>Yggdrasi GRC — Turn Statutory Directives into Reviewed Control Mappings</title>
+  <meta name="description" content="Explainable, on-premise AI that reads statutory AML directives and maps them to your processes, controls and audit gaps, with a reason for every match and your SMEs signing off before anything is released.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -1226,7 +1226,7 @@
       nav { display: none; }
     }
 
-    /* GRC Nexus implementation visual system — D02 Deep Navy & Cobalt. */
+    /* Yggdrasi GRC implementation visual system — D02 Deep Navy & Cobalt. */
     body {
       background-color: var(--bg);
       background-image:
@@ -1423,8 +1423,8 @@
   <header id="main-header">
     <div class="container header-inner">
       <div class="wordmark">
-        <img class="brand-mark" src="public/assets/grc-pinwheel.svg" alt="GRC Nexus">
-        <span>GRC NEXUS</span>
+        <img class="brand-mark" src="public/assets/grc-pinwheel.svg" alt="Yggdrasi GRC">
+        <span>YGGDRASI GRC</span>
       </div>
       <nav>
         <a href="#survey-benchmark">Audit Readiness</a>
@@ -1442,9 +1442,9 @@
     <div class="container hero-grid">
       <div>
         <div class="pill-badge">Enterprise Compliance Architecture · Payment &amp; Financial Infrastructure</div>
-        <h1>Turn 60-Page Statutory Directives into Instant Process &amp; Control Mapping.</h1>
+        <h1>Turn 60-Page Statutory Directives into Reviewed Process &amp; Control Mappings.</h1>
         <p class="hero-desc">
-          GRC Nexus provides deterministic, on-premise obligation mapping. Ingest statutory directives alongside internal counsel memos to evaluate process exposure and control coverage in seconds.
+          Yggdrasi GRC provides explainable, on-premise obligation mapping. Ingest statutory directives alongside internal counsel memos to see process exposure and control coverage in hours, not weeks, with a stated reason for every match and non-match.
         </p>
         <div class="hero-actions">
           <button type="button" onclick="switchHeroTab('survey')" class="btn-primary" style="display:inline-flex;align-items:center;gap:8px;cursor:pointer;border:none;">
@@ -1452,7 +1452,7 @@
             <span style="background:rgba(255,255,255,0.22);padding:2px 7px;border-radius:4px;font-size:10px;letter-spacing:0.04em;">INSTANT</span>
           </button>
           <a href="#survey-benchmark" class="btn-secondary">Benchmark Rails</a>
-          <a href="#deployment" class="btn-secondary" style="border:none;background:transparent;text-decoration:underline;padding:12px 6px;font-size:13px;color:var(--slate-muted);">Explore AML Engine →</a>
+          <a href="#deployment" class="btn-secondary" style="border:none;background:transparent;text-decoration:underline;padding:12px 6px;font-size:13px;color:var(--slate-muted);">How deployment works →</a>
         </div>
         <div class="metrics-strip" id="metrics-strip">
           <div class="metric-item">
@@ -1460,8 +1460,8 @@
             <div class="label">Platform modules</div>
           </div>
           <div class="metric-item">
-            <div class="val counter" data-target="0.84" data-decimals="2" data-suffix="s" style="color: var(--blue-ai);">0.00s</div>
-            <div class="label">Median evaluation</div>
+            <div class="val counter" data-target="100" data-decimals="0" data-suffix="%" style="color: var(--blue-ai);">0%</div>
+              <div class="label">Non-matches explained</div>
           </div>
           <div class="metric-item">
             <div class="val counter" data-target="4" data-decimals="0">0</div>
@@ -1485,8 +1485,8 @@
           </button>
           <button type="button" class="exec-tab-btn" id="tab-btn-synthesis" onclick="switchHeroTab('synthesis')">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-            Live Synthesis Demo
-          </button>
+            Sample Report
+</button>
         </div>
 
         <!-- TAB 1: HERO CUSTOMER ACQUISITION SURVEY -->
@@ -1531,11 +1531,11 @@
             <h3 class="survey-title">Select transaction flows in operational scope:</h3>
             <p class="survey-subtitle">Identifies whether Notice 626 and TRM guidelines apply to payout triggers.</p>
             <div class="survey-pills">
-              <div class="survey-pill selected" onclick="toggleHeroRail(this, 'VISA/Mastercard Settlement')">
-                <span>Card Network (VISA / MC)</span>
+              <div class="survey-pill selected" onclick="toggleHeroRail(this, 'Card Network Settlement')">
+                <span>Card Network Settlement</span>
                 <span class="check-icon">✓</span>
               </div>
-              <div class="survey-pill selected" onclick="toggleHeroRail(this, 'Merchant Wallets / PayPal / GrabPay')">
+              <div class="survey-pill selected" onclick="toggleHeroRail(this, 'Merchant Wallets &amp; Payouts')">
                 <span>Merchant Wallets &amp; Payouts</span>
                 <span class="check-icon">✓</span>
               </div>
@@ -1561,7 +1561,7 @@
               <span class="step-num">Final Step</span>
             </div>
             <h3 class="survey-title">Where should we deliver your regulatory exposure report?</h3>
-            <p class="survey-subtitle">Deterministic scoring is computed instantly on-screen with zero cloud retention.</p>
+            <p class="survey-subtitle">The diagnostic below is indicative and computed in your browser. Nothing is sent until you choose to send it.</p>
             <div class="survey-inputs">
               <div class="survey-field">
                 <label>Institutional Work Email</label>
@@ -1569,7 +1569,7 @@
               </div>
               <div class="survey-field">
                 <label>Organization / Financial Entity</label>
-                <input type="text" id="hero-org-input" placeholder="e.g. AsiaPay Technologies Pte Ltd" required>
+                <input type="text" id="hero-org-input" placeholder="e.g. Example Payments Pte Ltd" required>
               </div>
               <div class="survey-field">
                 <label>Designation / Role</label>
@@ -1606,12 +1606,12 @@
                 <span class="v" style="font-size:11px;color:var(--slate-body);text-align:right;">Missing automated PEP check prior to credit release</span>
               </div>
               <div class="result-row">
-                <span class="k">Evaluation Speed:</span>
-                <span class="v" style="color:var(--blue-ai);">0.84s Deterministic</span>
+                <span class="k">Result Type:</span>
+                  <span class="v" style="color:var(--blue-ai);">Indicative, from your answers</span>
               </div>
             </div>
             <div class="result-confirm-banner" id="res-confirm-msg">
-              ✅ <b>Assessment Pack Scheduled:</b> A confidential gap briefing &amp; sample control matrix has been dispatched to <span id="res-email-display">your work email</span>.
+              ✉️ <b>One more step:</b> your email app should have opened a message to <a href="mailto:hello@yggdrasi.com" style="color:inherit;font-weight:700;text-decoration:underline;">hello@yggdrasi.com</a> with your answers. Send it and we will reply to <span id="res-email-display">your work email</span> with a confidential gap briefing and sample control matrix.
             </div>
             <div class="survey-btn-row">
               <button type="button" class="btn-survey-back" onclick="resetHeroSurvey()">Retake Survey</button>
@@ -1626,13 +1626,13 @@
           </div>
         </div>
 
-        <!-- TAB 2: LIVE SYNTHESIS DEMO (Pre-existing card view) -->
+        <!-- TAB 2: SAMPLE REPORT (illustrative, fictional data) -->
         <div id="panel-synthesis" style="display: none;">
           <div class="exec-header">
             <span class="title">Executive Synthesis</span>
             <span class="eval-id">
               <span class="pulse-blue"></span>
-              EVAL #A-7731 · 0.84s
+              SAMPLE · FICTIONAL DATA
             </span>
           </div>
           <div class="exec-body">
@@ -1645,28 +1645,28 @@
             <div class="exec-rows">
               <div class="exec-row" style="transition-delay: 200ms;">
                 <span class="code">P-101</span>
-                <span class="name">VISA Settlement</span>
+                <span class="name">Card Network Settlement</span>
                 <span class="pct">94%</span>
               </div>
               <div class="exec-row gap-row" style="transition-delay: 350ms;">
                 <span class="code">P-102</span>
-                <span class="name">PayPal Payouts</span>
+                <span class="name">Merchant Wallet Payouts</span>
                 <span class="pct">88%</span>
               </div>
               <div class="exec-row" style="transition-delay: 500ms;">
                 <span class="code">P-103</span>
-                <span class="name">OCBC FAST Clearing</span>
+                <span class="name">FAST Domestic Clearing</span>
                 <span class="pct">76%</span>
               </div>
             </div>
 
             <div class="exec-alert">
-              ⚠️ <b>P-102 (Merchant Wallet Payouts / PayPal)</b> lacks mandatory automated PEP screening prior to credit release.
+              ⚠️ <b>P-102 (Merchant Wallet Payouts)</b> lacks mandatory automated PEP screening prior to credit release.
             </div>
           </div>
           <div class="exec-footer">
-            <span>Demonstration dataset</span>
-            <span>Deterministic Scoring</span>
+            <span>Fictional demonstration data</span>
+            <span>SME review before release</span>
           </div>
         </div>
       </div>
@@ -1701,7 +1701,7 @@
       <div class="sec-tag">01 / Audit Readiness Diagnostic</div>
       <h2 class="sec-heading">Cross-Border Obligation &amp; Control Gap Benchmark</h2>
       <p class="sec-desc">
-        Evaluate your institution's statutory exposure across payment rails in under 2 minutes. Receive an instant gap diagnostic and customized control mitigation matrix.
+        Evaluate your institution's statutory exposure across payment rails in under 2 minutes. See an indicative gap diagnostic instantly, then request a customised control mitigation matrix by email.
       </p>
 
       <div class="survey-full-grid">
@@ -1741,11 +1741,11 @@
               2. Active Transaction Rails in Operational Scope
             </label>
             <div class="survey-pills" id="full-rails-pills">
-              <div class="survey-pill selected" onclick="toggleFullRail(this, 'VISA/Mastercard Settlement')">
-                <span>Card Network (VISA / MC)</span>
+              <div class="survey-pill selected" onclick="toggleFullRail(this, 'Card Network Settlement')">
+                <span>Card Network Settlement</span>
                 <span class="check-icon">✓</span>
               </div>
-              <div class="survey-pill selected" onclick="toggleFullRail(this, 'Merchant Wallets / GrabPay / PayPal')">
+              <div class="survey-pill selected" onclick="toggleFullRail(this, 'Merchant Wallets &amp; Payouts')">
                 <span>Merchant Wallets &amp; Payouts</span>
                 <span class="check-icon">✓</span>
               </div>
@@ -1795,7 +1795,7 @@
               </div>
               <div class="survey-field">
                 <label>Financial Institution / Company Name</label>
-                <input type="text" id="full-org" placeholder="e.g. Asia Capital Payments Pte Ltd" required>
+                <input type="text" id="full-org" placeholder="e.g. Example Capital Pte Ltd" required>
               </div>
             </div>
             <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
@@ -1825,7 +1825,7 @@
             <div style="font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:0.08em;color:var(--slate-muted);font-weight:700;">
               Live Benchmark Gauge
             </div>
-            <span class="tag ai">Deterministic</span>
+            <span class="tag ai">Indicative</span>
           </div>
 
           <h4 style="font-size:20px;font-weight:800;color:var(--navy);line-height:1.3;margin-bottom:8px;">
@@ -1859,13 +1859,13 @@
               <span class="v" style="color:var(--amber);">Merchant Wallets (P-102)</span>
             </div>
             <div class="result-row">
-              <span class="k">Evaluation Latency:</span>
-              <span class="v" style="color:var(--blue-ai);">0.84 Seconds (Deterministic)</span>
+              <span class="k">Result Type:</span>
+              <span class="v" style="color:var(--blue-ai);">Indicative, from your answers</span>
             </div>
           </div>
 
           <div id="full-result-success" style="display:none;margin-top:20px;" class="result-confirm-banner">
-            ✅ <b>Benchmark Report Queued:</b> Detailed gap matrix and deployment schedule dispatched to <span id="full-res-email" style="font-weight:700;">your email</span>.
+            ✉️ <b>One more step:</b> your email app should have opened a message to <a href="mailto:hello@yggdrasi.com" style="color:inherit;font-weight:700;text-decoration:underline;">hello@yggdrasi.com</a> with your answers. Send it and we will reply to <span id="full-res-email" style="font-weight:700;">your email</span> with a detailed gap matrix and deployment schedule.
           </div>
 
           <div style="margin-top:20px;padding-top:16px;border-top:1px solid var(--border);font-size:11px;color:var(--slate-muted);display:flex;justify-content:space-between;">
@@ -1881,7 +1881,7 @@
   <section id="capabilities" class="section-light">
     <div class="container reveal">
       <div class="sec-tag">01 / Capabilities</div>
-      <h2 class="sec-heading">The 3-Step Deterministic Workflow</h2>
+      <h2 class="sec-heading">The 3-Step Reviewed Workflow</h2>
       <p class="sec-desc">Three moves, zero configuration project in front of them. Click any step to inspect the underlying mechanics.</p>
 
       <div class="cards-grid-3">
@@ -1924,11 +1924,11 @@
           </div>
           <div class="title">Audit gap report</div>
           <p class="body">
-            Instant % likelihood scoring, coverage ratio across exposed rails, and direct flags on unmitigated vulnerabilities.
+            % likelihood scoring, coverage ratio across exposed rails, and direct flags on unmitigated vulnerabilities, each with its reasoning.
           </p>
           <div class="tag-list">
-            <span class="tag success">92% Coverage</span>
-            <span class="tag warning">PayPal Gap Flag</span>
+            <span class="tag success">Coverage Ratios</span>
+            <span class="tag warning">Gap Flags</span>
             <span class="tag">Audit Ready</span>
           </div>
         </div>
@@ -1950,8 +1950,8 @@
         </div>
         <div class="feat-card">
           <div class="tag-lbl primary">Feature</div>
-          <div class="feat-title">Deterministic Evaluation</div>
-          <div class="feat-desc">The same directive and memo produce the exact same readout every time.</div>
+          <div class="feat-title">Explained Evaluation</div>
+          <div class="feat-desc">Every match and every assessed non-match carries a stated reason, and your SMEs sign off before anything is released.</div>
         </div>
         <div class="feat-card">
           <div class="tag-lbl ai">Feature</div>
@@ -1973,7 +1973,7 @@
       <div class="sec-tag">02 / Phased Deployment</div>
       <h2 class="sec-heading">Targeted validation across core payment rails in weeks, not years.</h2>
       <p class="sec-desc">
-        We prove deterministic regulatory compliance on the transaction rails that actually move institutional capital — VISA card settlement, PayPal merchant wallets, and OCBC FAST clearing — before scaling across the broader enterprise risk universe.
+        We prove the mapping on the transaction rails that actually move institutional capital — card network settlement, merchant wallet payouts and FAST domestic clearing — before scaling across the broader enterprise risk universe.
       </p>
 
       <div class="cards-grid-3">
@@ -1989,7 +1989,7 @@
             <span class="num">Phase 2</span>
           </div>
           <div class="title">Evaluate and flag</div>
-          <p class="body">Deterministic semantic evaluation run across payment rails in scope, with unmitigated controls surfaced as gaps.</p>
+          <p class="body">Reasoned semantic evaluation run across payment rails in scope, with unmitigated controls surfaced as gaps for SME review.</p>
         </div>
         <div class="wf-card" style="cursor: default;">
           <div class="wf-card-header">
@@ -2001,9 +2001,9 @@
       </div>
 
       <div class="tag-list" style="margin-top: 12px;">
-        <span class="tag" style="padding: 6px 12px;">VISA Settlement</span>
-        <span class="tag" style="padding: 6px 12px;">PayPal Payouts</span>
-        <span class="tag" style="padding: 6px 12px;">OCBC FAST Clearing</span>
+        <span class="tag" style="padding: 6px 12px;">Card Network Settlement</span>
+        <span class="tag" style="padding: 6px 12px;">Merchant Wallet Payouts</span>
+        <span class="tag" style="padding: 6px 12px;">FAST Domestic Clearing</span>
         <span class="tag" style="padding: 6px 12px;">Corporate Payroll</span>
       </div>
     </div>
@@ -2015,7 +2015,7 @@
       <div class="sec-tag">03 / Architecture Map</div>
       <h2 class="sec-heading">22 modules. One obligation engine at the centre.</h2>
       <p class="sec-desc">
-        CORE-02: Regulatory Obligations serves as the foundational core engine. Every other module is a surface the same deterministic evidence already feeds — no re-keying, no parallel spreadsheets.
+        CORE-02: Regulatory Obligations serves as the foundational core engine. Every other module is a surface the same SME-approved evidence already feeds — no re-keying, no parallel spreadsheets.
       </p>
 
       <div class="arch-grid">
@@ -2097,13 +2097,13 @@
         <div class="sec-tag">04 / For Consultancies</div>
         <h2 class="sec-heading">Empowering Boutique GRC Consultancies &amp; 2nd-Line Risk Teams.</h2>
         <p class="sec-desc" style="margin-bottom: 0;">
-          Advisory firms sell judgement, not data entry. GRC Nexus multiplies audit throughput roughly tenfold on the mechanical half of an engagement — reading the directive, listing the exposed processes, checking what stands behind them — without a multi-year bank IT integration cycle in the way.
+          Advisory firms sell judgement, not data entry. Yggdrasi GRC takes over the mechanical half of an engagement — reading the directive, listing the exposed processes, checking what stands behind them — without a multi-year bank IT integration cycle in the way.
         </p>
 
         <div class="metrics-row">
           <div class="m-box">
-            <div class="v">10x</div>
-            <div class="l">Audit throughput</div>
+            <div class="v">100%</div>
+            <div class="l">Matches SME-reviewed</div>
           </div>
           <div class="m-box">
             <div class="v">0</div>
@@ -2132,7 +2132,7 @@
             <div>A preserved audit trail showing which reading of the directive produced which flag.</div>
           </li>
         </ul>
-        <a href="#deployment" class="btn-partner">Open the engine and see the output</a>
+        <a href="mailto:hello@yggdrasi.com?subject=Yggdrasi%20GRC%20partner%20walkthrough" class="btn-partner">Book a partner walkthrough</a>
       </div>
     </div>
   </section>
@@ -2163,12 +2163,12 @@
   <!-- Closing Call to Action -->
   <section class="closing">
     <div class="container reveal">
-      <h2>Run your first obligation review in the next ten minutes.</h2>
+      <h2>See your own directive mapped.</h2>
       <p>
-        The sample Notice 626 directive and counsel memo are already loaded. Press evaluate and read the gap report.
+        Book a walkthrough and we will run a sample Notice 626 directive and counsel memo against a demonstration control library with you, then walk you through the gap report.
       </p>
       <div class="closing-actions">
-        <a href="#deployment" class="btn-primary">Launch Live AML Parser ⚡</a>
+        <a href="mailto:hello@yggdrasi.com?subject=Yggdrasi%20GRC%20walkthrough" class="btn-primary">Book a Walkthrough</a>
         <a href="#architecture" class="btn-secondary">View Architecture Map</a>
       </div>
     </div>
@@ -2179,7 +2179,7 @@
     <div class="container footer-inner">
       <div class="footer-brand">
         <div class="footer-dot"></div>
-        <span class="mono" style="font-weight: 700; color: var(--navy); letter-spacing: 0.05em;">GRC NEXUS</span>
+        <span class="mono" style="font-weight: 700; color: var(--navy); letter-spacing: 0.05em;">YGGDRASI GRC</span>
         <span>·</span>
         <span>Adrish Holdings Pte Ltd (UEN: 202631108D)</span>
       </div>
@@ -2188,7 +2188,7 @@
       </div>
     </div>
     <div class="container" style="margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border); font-size: 11px; color: var(--slate-muted); text-align: center; line-height: 1.5;">
-      Disclaimer: GRC Nexus is a software analytics and control mapping platform developed by Adrish Holdings Pte Ltd. It does not provide legal advice, statutory certification, or regulatory compliance endorsements.
+      Disclaimer: Yggdrasi GRC is a software analytics and control mapping platform developed by Adrish Holdings Pte Ltd. It does not provide legal advice, statutory certification, or regulatory compliance endorsements.
     </div>
   </footer>
 
@@ -2276,11 +2276,11 @@
       },
       {
         tag: 'Step 02 · Semantic Criteria Extraction',
-        text: 'The engine deterministically pulls the criteria that make a process in-scope (cross-border wire transfers, foreign currency settlement, stored value thresholds) alongside required mitigating controls (velocity checks, sanctions screening, PEP verifications). Every matched parameter is highlighted with exact statutory citations.'
+        text: 'The engine pulls the criteria that make a process in-scope (cross-border wire transfers, foreign currency settlement, stored value thresholds) alongside required mitigating controls (velocity checks, sanctions screening, PEP verifications). Every matched parameter is highlighted with exact statutory citations.'
       },
       {
         tag: 'Step 03 · Audit Gap & Likelihood Scoring',
-        text: 'Instantly computes percentage likelihood of statutory exposure across every payment rail in scope. Mitigated controls are paired with process nodes, while unmitigated paths (e.g. PayPal merchant wallet payouts lacking automated PEP screening) are flagged with immediate red alerts for compliance remediation.'
+        text: 'Computes percentage likelihood of statutory exposure across every payment rail in scope. Mitigated controls are paired with process nodes, while unmitigated paths (e.g. merchant wallet payouts lacking automated PEP screening) are flagged with immediate red alerts for compliance remediation.'
       }
     ];
 
@@ -2327,6 +2327,20 @@
       }
     }
 
+    // Survey answers are sent by the visitor's own email app; there is no backend.
+    const CONTACT_EMAIL = 'hello@yggdrasi.com';
+    function selectedText(selector) {
+      return [...document.querySelectorAll(selector)].map(el => el.querySelector('span').textContent.trim()).join(', ') || 'None selected';
+    }
+    function fieldValue(id) {
+      const el = document.getElementById(id);
+      return el && el.value ? el.value.trim() : '';
+    }
+    function openLeadEmail(subject, lines) {
+      const body = lines.filter(([, value]) => value).map(([label, value]) => label + ': ' + value).join('\n');
+      window.location.href = 'mailto:' + CONTACT_EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body + '\n');
+    }
+
     let surveyProfile = 'Major Payment Institution (MPI)';
     function selectSurveyProfile(el, profile) {
       document.querySelectorAll('#hero-step-1 .survey-pill').forEach(p => p.classList.remove('selected'));
@@ -2369,6 +2383,14 @@
         }
         return;
       }
+
+            openLeadEmail('Audit readiness diagnostic request', [
+        ['Entity classification', surveyProfile],
+        ['Rails in scope', selectedText('#hero-step-2 .survey-pill.selected')],
+        ['Organisation', fieldValue('hero-org-input')],
+        ['Role', fieldValue('hero-role-input')],
+        ['Work email', emailInput.value.trim()],
+      ]);
 
       if (submitBtn) {
         submitBtn.textContent = 'Analyzing Regulatory Rails... ⚡';
@@ -2443,6 +2465,16 @@
         }
         return;
       }
+
+            openLeadEmail('Cross-border obligation benchmark request', [
+        ['Entity classification', selectedText('#full-profile-pills .survey-pill.selected')],
+        ['Rails in scope', selectedText('#full-rails-pills .survey-pill.selected')],
+        ['Primary bottleneck', selectedText('.survey-pill.selected[onclick^="setFullBottleneck"]')],
+        ['Control library size', (document.getElementById('full-controls') || {}).selectedOptions?.[0]?.textContent],
+        ['Organisation', fieldValue('full-org')],
+        ['Role', fieldValue('full-role')],
+        ['Work email', email.value.trim()],
+      ]);
 
       if (successBanner && emailDisplay) {
         emailDisplay.textContent = email.value;
