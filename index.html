@@ -48,7 +48,7 @@
     .button-outline { border:1px solid var(--pale); color:var(--grey); }
     .button-light:hover { background:var(--warp); } .button-outline:hover { background:var(--harbor); }
     .hero-art { position:relative; display:grid; place-items:center; }
-    .hero-art::before { content:""; position:absolute; width:92%; aspect-ratio:1; border:1px solid rgba(186,203,217,.18); border-radius:50%; }
+    .hero-art::before { content:""; position:absolute; width:92%; aspect-ratio:1; border:1px solid rgba(186,203,217,.18); border-radius:50%; transform:translateY(-1.2%); }
     .hero-art img { display:block; width:min(100%,470px); position:relative; }
     .intro { border-bottom:1px solid var(--line); }
     .intro-inner { display:grid; grid-template-columns:.38fr 1fr; gap:45px; padding:42px 0; }
@@ -101,6 +101,13 @@
     html[data-theme="light"] .footer strong { color:var(--navy); }
     html[data-theme="light"] a:focus-visible, html[data-theme="light"] button:focus-visible { outline-color:var(--navy); }
     @media(max-width:760px) { .wrap { width:min(100% - 36px,1180px); } .nav { padding:14px 0; align-items:flex-start; } .identity img { width:46px;height:46px; } .identity span { font-size:16px; } .navlinks { gap:12px 18px; justify-content:flex-end; } .navlinks .nav-cta { padding:5px 10px; } .hero-grid { min-height:auto; grid-template-columns:1fr; padding:68px 0 55px; gap:30px; } .hero-art img { width:min(75%,320px); } .hero-art::before { width:min(85%,350px); } .intro-inner,.split,.product-panel { grid-template-columns:1fr; gap:20px; } section.content { padding:72px 0; } .vision-steps { grid-template-columns:1fr; } .vision-step + .vision-step { border-left:0; border-top:1px solid rgba(186,203,217,.3); margin-top:25px; padding:25px 0 0; } .contact { padding:72px 0; } .contact-inner { align-items:flex-start; flex-direction:column; } }
+    @media(max-width:760px) {
+      /* A fixed, non-interactive crop of the left half of the approved logo. */
+      body::before, body::after { content:""; position:fixed; right:0; top:25vh; top:25svh; height:50vh; height:50svh; width:25vh; width:25svh; background-position:left center; background-size:auto 100%; background-repeat:no-repeat; opacity:.08; pointer-events:none; z-index:1; }
+      body::before { background-image:url('public/assets/brand/yggdrasi-dark.svg'); }
+      body::after { background-image:url('public/assets/brand/yggdrasi-light.svg'); }
+      .wrap { position:relative; z-index:2; }
+    }
     @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
   </style>
 </head>
