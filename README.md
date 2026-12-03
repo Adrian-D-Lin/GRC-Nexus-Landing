@@ -1,7 +1,7 @@
 # Yggdrasi GRC — landing page
 
-The public landing page for **Yggdrasi GRC**, explainable, on-premise obligation
-mapping for regulated financial institutions.
+The public landing page for **Yggdrasi**, introducing founder Adrian Lin,
+RegObligation and the longer-term GRC platform vision.
 
 **Live page:** https://adrian-d-lin.github.io/GRC-Nexus-Landing/
 
@@ -11,9 +11,9 @@ mapping for regulated financial institutions.
 is no build step. The GitHub Pages workflow publishes `index.html` and the
 `public/` folder only. Nothing else in this repository is served.
 
-The survey forms have no backend. On submit they open the visitor's email app
-with their answers addressed to `CONTACT_EMAIL`, set near the top of the
-script in `index.html`. That mailbox must exist before the page goes live.
+The page uses a direct email link for enquiries; it has no contact form or
+backend. The former benchmark survey has been removed from this draft.
+See `BRAND.md` for the current digital colours and logo assets.
 
 The React/TanStack project in `src/` is not part of the deployed page.
 
@@ -27,6 +27,5 @@ Then open http://localhost:8000/.
 
 ## Company
 
-Adrish Holdings Pte Ltd (UEN 202631108D). Yggdrasi GRC is a software analytics
-and control mapping platform. It does not provide legal advice, statutory
-certification or regulatory compliance endorsements.
+Adrish Holdings Pte Ltd (UEN 202631108D). Roadmap descriptions are future
+direction and should not be presented as capabilities already delivered.
