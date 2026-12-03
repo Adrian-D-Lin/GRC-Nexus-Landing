@@ -10,11 +10,12 @@
   <meta property="og:type" content="website">
   <title>Yggdrasi — A clearer path through complexity</title>
   <link rel="icon" href="public/assets/brand/yggdrasi-light.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="public/assets/brand/tokens.css">
   <script>
     try { if (localStorage.getItem('yggdrasi-theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch (_) {}
   </script>
   <style>
-    :root { color-scheme: light; --navy:#0B1D36; --grey:#ECEBE8; --harbor:#1C3555; --slate:#315274; --steel:#58718D; --pale:#BACBD9; --crow:#162229; --warp:#E9F2F2; --gold:#DAA520; --vivid:#EFBF04; --line:rgba(11,29,54,.16); }
+    :root { color-scheme: light; --navy:var(--ygg-classic-navy); --grey:var(--ygg-soft-grey); --harbor:var(--ygg-deep-harbor); --slate:var(--ygg-slate-blue); --steel:var(--ygg-soft-steel); --pale:var(--ygg-pale-blue); --crow:var(--ygg-crow-feather); --warp:var(--ygg-warp-drive); --gold:var(--ygg-goldenrod); --vivid:var(--ygg-vivid-gold); --line:rgba(11,29,54,.16); }
     * { box-sizing:border-box; }
     html { scroll-behavior:smooth; }
     body { margin:0; background:var(--grey); color:var(--navy); font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
@@ -159,3 +160,4 @@
   </script>
 </body>
 </html>
+
