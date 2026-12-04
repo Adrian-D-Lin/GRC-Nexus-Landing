@@ -8,7 +8,7 @@ This file is a shared reference for digital design and implementation. The brand
 
 ## Product name
 
-**RegObligation** is the formal name of Yggdrasi's flagship product. “Regulatory obligation scanner” is a descriptive phrase, not its formal name. Do not imply the wider platform is already delivered when describing the flagship.
+**RegObligation** is the formal name of Yggdrasi's flagship product. Use the name consistently and do not imply the wider platform is already delivered.
 
 For public RegObligation capability and engagement details, Adrian's current statement is **“Details coming soon.”** Keep detailed capability descriptions and proposed arrangements in internal working materials until Adrian approves an expanded public statement.
 
