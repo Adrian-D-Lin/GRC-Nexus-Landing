@@ -7,8 +7,8 @@ RegObligation and the longer-term GRC platform vision.
 
 ## What is deployed
 
-`index.html` is the whole page: markup, styles and script are inline, so there
-is no build step. The GitHub Pages workflow publishes `index.html` and the
+`index.html` contains the page markup, application styles and script. It loads
+the shared colour stylesheet from `public/assets/brand/`; there is no build step. The GitHub Pages workflow publishes `index.html` and the
 `public/` folder only. Nothing else in this repository is served.
 
 The page uses a direct email link for enquiries; it has no contact form or
