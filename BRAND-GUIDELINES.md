@@ -24,7 +24,7 @@ Yggdrasi's chosen voice is **professional and approachable**: credible, calm and
 
 ## Founder story
 
-Present Adrian's risk and audit background as a source of rapport with fellow practitioners and as a perspective informing how Yggdrasi is built. Adrian selected a third-person main founder introduction; an optional first-person quotation remains under development. The intention is to build a better product from an understanding of practitioners' work. Support factual founder claims and substantiate any comparative product-quality claims; do not present an ambition as a measured outcome.
+Present Adrian's risk and audit background as a source of rapport with fellow practitioners and as a perspective informing how Yggdrasi is built. Adrian selected a third-person main founder introduction and approved a first-person founder quotation. Consult the approved wording in the central brand source; wording approval is not, by itself, an instruction to publish. The intention is to build a better product from an understanding of practitioners' work. Support factual founder claims and substantiate any comparative product-quality claims; do not present an ambition as a measured outcome.
 
 ## Before changing a user interface
 
