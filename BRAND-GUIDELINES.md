@@ -18,6 +18,10 @@ The initial marketing materials should address potential investors and organisat
 
 Offer three ways to begin an engagement: start a conversation, request a demonstration, or enquire about a pilot. Direct people to the company website or `contact.us@yggdrasi.com`. A request does not imply that a demonstration, pilot or commercial arrangement has already been agreed. The website's current contact link opens email; do not describe it as a separate web form unless one is implemented.
 
+## Brand voice
+
+Yggdrasi's chosen voice is **professional and approachable**: credible, calm and human. Use precise, familiar language and direct sentences; respect the reader's expertise and support factual claims. Adapt the level of formality to the channel while maintaining the same underlying voice. For public RegObligation details, follow the “Details coming soon” boundary above.
+
 ## Before changing a user interface
 
 1. Read this guide, the project's brand application notes and its version file. Inspect the existing implementation and the relevant product design before choosing component roles.
