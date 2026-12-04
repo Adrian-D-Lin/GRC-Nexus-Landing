@@ -10,6 +10,10 @@ This file is a shared reference for digital design and implementation. The brand
 
 **RegObligation** is the formal name of Yggdrasi's flagship product. “Regulatory obligation scanner” is a descriptive phrase, not its formal name. Do not imply the wider platform is already delivered when describing the flagship.
 
+## Initial marketing audiences
+
+The initial marketing materials should address potential investors and organisational decision-makers who may be interested in a pilot or early adoption of RegObligation. Tailor the supporting detail to each audience while retaining the same company story. Do not claim a specific pilot offer, product readiness, sector, customer or commercial arrangement without confirmation.
+
 ## Before changing a user interface
 
 1. Read this guide, the project's brand application notes and its version file. Inspect the existing implementation and the relevant product design before choosing component roles.
