@@ -14,6 +14,8 @@ This file is a shared reference for digital design and implementation. The brand
 
 The initial marketing materials should address potential investors and organisational decision-makers who may be interested in a pilot or early adoption of RegObligation. Tailor the supporting detail to each audience while retaining the same company story. Do not claim a specific pilot offer, product readiness, sector, customer or commercial arrangement without confirmation.
 
+Offer three ways to begin an engagement: start a conversation, request a demonstration, or enquire about a pilot. Direct people to the company website or `contact.us@yggdrasi.com`. A request does not imply that a demonstration, pilot or commercial arrangement has already been agreed. The website's current contact link opens email; do not describe it as a separate web form unless one is implemented.
+
 ## Before changing a user interface
 
 1. Read this guide, the project's brand application notes and its version file. Inspect the existing implementation and the relevant product design before choosing component roles.
