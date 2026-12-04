@@ -4,7 +4,11 @@ This file is a shared reference for digital design and implementation. The brand
 
 ## Company tagline
 
-**Building the future of AI-enabled GRC.** Adrian selected this tagline on 4 December 2026. It expresses the company's intended direction; it does not imply that the complete platform is already available. Product naming remains a separate decision.
+**Building the future of AI-enabled GRC.** Adrian selected this tagline on 4 December 2026. It expresses the company's intended direction; it does not imply that the complete platform is already available.
+
+## Product name
+
+**RegObligation** is the formal name of Yggdrasi's flagship product. “Regulatory obligation scanner” is a descriptive phrase, not its formal name. Do not imply the wider platform is already delivered when describing the flagship.
 
 ## Before changing a user interface
 
