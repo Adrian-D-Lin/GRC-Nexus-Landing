@@ -2,6 +2,10 @@
 
 This file is a shared reference for digital design and implementation. The brand source publishes approved colours, logos and this guidance to participating projects through reviewable updates. The project's local version file identifies its installed asset version; check the accompanying update notes for the guidance baseline. Do not edit synchronized assets or this file by hand.
 
+## Company tagline
+
+**Building the future of AI-enabled GRC.** Adrian selected this tagline on 4 December 2026. It expresses the company's intended direction; it does not imply that the complete platform is already available. Product naming remains a separate decision.
+
 ## Before changing a user interface
 
 1. Read this guide, the project's brand application notes and its version file. Inspect the existing implementation and the relevant product design before choosing component roles.
