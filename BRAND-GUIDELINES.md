@@ -22,6 +22,10 @@ Offer three ways to begin an engagement: start a conversation, request a demonst
 
 Yggdrasi's chosen voice is **professional and approachable**: credible, calm and human. Use precise, familiar language and direct sentences; respect the reader's expertise and support factual claims. Adapt the level of formality to the channel while maintaining the same underlying voice. For public RegObligation details, follow the “Details coming soon” boundary above.
 
+## Founder story
+
+Present Adrian's risk and audit background as a source of rapport with fellow practitioners and as a perspective informing how Yggdrasi is built. The intention is to build a better product from an understanding of practitioners' work. Support factual founder claims and substantiate any comparative product-quality claims; do not present an ambition as a measured outcome.
+
 ## Before changing a user interface
 
 1. Read this guide, the project's brand application notes and its version file. Inspect the existing implementation and the relevant product design before choosing component roles.
