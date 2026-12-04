@@ -1,6 +1,6 @@
 # Yggdrasi digital brand reference
 
-Working digital brand reference, agreed during the Yggdrasi brand development. The current website is an initial application; validate actual combinations in context.
+Working digital brand reference, agreed during the Yggdrasi brand development. Read `BRAND-GUIDELINES.md` before UI work. The current website is an initial application; validate actual combinations in context. Adrian confirmed the palette as approved: do not introduce additional colours, shades or tints without explicit approval.
 
 ## Identity
 
