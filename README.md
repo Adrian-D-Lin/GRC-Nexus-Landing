@@ -7,13 +7,13 @@ RegObligation and the longer-term GRC platform vision.
 
 ## What is deployed
 
-`index.html` is the whole page: markup, styles and script are inline, so there
-is no build step. The GitHub Pages workflow publishes `index.html` and the
+`index.html` contains the page markup, application styles and script. It loads
+the shared colour stylesheet from `public/assets/brand/`; there is no build step. The GitHub Pages workflow publishes `index.html` and the
 `public/` folder only. Nothing else in this repository is served.
 
 The page uses a direct email link for enquiries; it has no contact form or
 backend. The former benchmark survey has been removed from this draft.
-See `BRAND.md` for the current digital colours and logo assets.
+Before UI work, read `BRAND-GUIDELINES.md` and `BRAND.md`. Shared colours and logos are under `public/assets/brand/`; `version.txt` records the installed asset version. Typography is deferred.
 
 The React/TanStack project in `src/` is not part of the deployed page.
 
