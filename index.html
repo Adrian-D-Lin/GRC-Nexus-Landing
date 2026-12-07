@@ -4,26 +4,29 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0B1D36">
-  <meta name="description" content="Meet Yggdrasi: a founder-led vision for a more connected approach to governance, risk and compliance, beginning with RegObligation.">
-  <meta property="og:title" content="Yggdrasi — a clearer path through complexity">
-  <meta property="og:description" content="RegObligation is the first step in a wider vision for connected governance, risk and compliance.">
+  <meta name="description" content="Yggdrasi is building towards an AI-enabled GRC platform for professionals whose decisions carry accountability.">
+  <meta property="og:title" content="Yggdrasi — Building the future of AI-enabled GRC">
+  <meta property="og:description" content="AI-enabled GRC, guided by professional expertise and judgement.">
   <meta property="og:type" content="website">
-  <title>Yggdrasi — A clearer path through complexity</title>
+  <title>Yggdrasi — Building the future of AI-enabled GRC</title>
   <link rel="icon" href="public/assets/brand/yggdrasi-light.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="public/assets/brand/tokens.css">
   <script>
     try { if (localStorage.getItem('yggdrasi-theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch (_) {}
   </script>
   <style>
-    :root { color-scheme: light; --navy:#0B1D36; --grey:#ECEBE8; --harbor:#1C3555; --slate:#315274; --steel:#58718D; --pale:#BACBD9; --crow:#162229; --warp:#E9F2F2; --gold:#DAA520; --vivid:#EFBF04; --line:rgba(11,29,54,.16); }
+    @font-face { font-family:Geist; src:url('public/assets/brand/fonts/Geist-Sans-Variable.woff2') format('woff2'); font-weight:100 900; font-style:normal; font-display:swap; }
+    @font-face { font-family:'Geist Serif'; src:url('public/assets/brand/fonts/Geist-Serif-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+    :root { color-scheme: light; --navy:var(--ygg-classic-navy); --grey:var(--ygg-soft-grey); --harbor:var(--ygg-deep-harbor); --slate:var(--ygg-slate-blue); --steel:var(--ygg-soft-steel); --pale:var(--ygg-pale-blue); --crow:var(--ygg-crow-feather); --warp:var(--ygg-warp-drive); --gold:var(--ygg-goldenrod); --vivid:var(--ygg-vivid-gold); --line:var(--pale); }
     * { box-sizing:border-box; }
     html { scroll-behavior:smooth; }
-    body { margin:0; background:var(--grey); color:var(--navy); font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    body { margin:0; background:var(--grey); color:var(--navy); font:16px/1.65 Geist,system-ui,-apple-system,"Segoe UI",sans-serif; }
     a { color:inherit; }
     a:focus-visible, button:focus-visible { outline:3px solid var(--gold); outline-offset:4px; }
     .wrap { width:min(1180px,calc(100% - 48px)); margin:auto; }
     .skip { position:absolute; top:-100px; left:18px; z-index:10; padding:10px 14px; background:var(--grey); color:var(--navy); }
     .skip:focus { top:12px; }
-    .topbar { background:var(--navy); color:var(--grey); border-bottom:1px solid rgba(186,203,217,.2); }
+    .topbar { background:var(--navy); color:var(--grey); border-bottom:1px solid var(--slate); }
     .nav { min-height:88px; display:flex; align-items:center; justify-content:space-between; gap:24px; }
     .identity { display:flex; align-items:center; gap:13px; text-decoration:none; }
     .identity img { width:54px; height:54px; }
@@ -39,7 +42,7 @@
     .eyebrow { display:flex; align-items:center; gap:12px; color:var(--gold); font-size:12px; font-weight:700; letter-spacing:.18em; text-transform:uppercase; }
     .eyebrow::before { content:""; width:29px; height:1px; background:currentColor; }
     h1,h2,h3,p { margin-top:0; }
-    h1,h2 { font-family:Georgia,"Times New Roman",serif; font-weight:400; letter-spacing:-.035em; }
+    h1,h2 { font-family:'Geist Serif',Georgia,serif; font-weight:400; letter-spacing:-.035em; }
     h1 { max-width:680px; font-size:clamp(3.2rem,6vw,5.4rem); line-height:1.03; margin:26px 0; }
     .hero p { max-width:560px; color:var(--pale); font-size:clamp(1.05rem,1.5vw,1.2rem); line-height:1.75; }
     .hero-actions { display:flex; flex-wrap:wrap; gap:14px; margin-top:34px; }
@@ -48,33 +51,33 @@
     .button-outline { border:1px solid var(--pale); color:var(--grey); }
     .button-light:hover { background:var(--warp); } .button-outline:hover { background:var(--harbor); }
     .hero-art { position:relative; display:grid; place-items:center; }
-    .hero-art::before { content:""; position:absolute; width:92%; aspect-ratio:1; border:1px solid rgba(186,203,217,.18); border-radius:50%; transform:translateY(-1.2%); }
+    .hero-art::before { content:""; position:absolute; width:92%; aspect-ratio:1; border:1px solid var(--slate); border-radius:50%; transform:translateY(-1.2%); }
     .hero-art img { display:block; width:min(100%,470px); height:auto; position:relative; }
     .intro { border-bottom:1px solid var(--line); }
     .intro-inner { display:grid; grid-template-columns:.38fr 1fr; gap:45px; padding:42px 0; }
     .section-label { font-size:12px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--slate); }
-    .intro p { max-width:760px; margin:0; font-family:Georgia,serif; font-size:clamp(1.3rem,2.1vw,1.75rem); line-height:1.45; }
+    .intro p { max-width:760px; margin:0; font-family:'Geist Serif',Georgia,serif; font-size:clamp(1.3rem,2.1vw,1.75rem); line-height:1.45; }
     section.content { padding:105px 0; }
     .split { display:grid; grid-template-columns:.8fr 1fr; gap:100px; }
     h2 { font-size:clamp(2.5rem,4vw,3.9rem); line-height:1.12; margin:16px 0 20px; }
     .body-copy { max-width:600px; font-size:1.06rem; line-height:1.8; }
     .body-copy p { margin-bottom:22px; }
     .founder { background:var(--grey); }
-    .founder-note { border-left:2px solid var(--gold); padding-left:26px; margin-top:28px; color:var(--slate); }
+    .founder-note { border-left:2px solid var(--gold); padding-left:26px; margin:28px 0 0; color:var(--slate); font-family:'Geist Serif',Georgia,serif; font-size:1.25rem; line-height:1.55; }
     .product { background:var(--warp); }
     .product-header { display:flex; flex-wrap:wrap; align-items:flex-start; justify-content:space-between; gap:24px; }
     .product-header > div { min-width:0; }
     .product-header h2 { overflow-wrap:anywhere; }
-    .tag { display:inline-block; padding:5px 10px; border:1px solid rgba(49,82,116,.4); border-radius:30px; color:var(--slate); font-size:12px; font-weight:650; white-space:nowrap; }
+    .tag { display:inline-block; padding:5px 10px; border:1px solid var(--slate); border-radius:30px; color:var(--slate); font-size:12px; font-weight:650; white-space:nowrap; }
     .product-panel { margin-top:40px; background:var(--grey); border:1px solid var(--line); padding:clamp(26px,4vw,50px); display:grid; grid-template-columns:1fr 1fr; gap:50px; }
-    .product-panel h3 { font-family:Georgia,serif; font-size:1.8rem; font-weight:400; line-height:1.2; }
+    .product-panel h3 { font-family:'Geist Serif',Georgia,serif; font-size:1.8rem; font-weight:400; line-height:1.2; }
     .product-panel p { margin-bottom:0; }
     .mini-label { font-size:12px; letter-spacing:.12em; text-transform:uppercase; font-weight:700; color:var(--slate); }
     .vision { background:var(--navy); color:var(--grey); }
     .vision .section-label { color:var(--pale); } .vision p { color:var(--pale); }
-    .vision-steps { display:grid; grid-template-columns:1fr 1fr; gap:0; margin-top:45px; border-top:1px solid rgba(186,203,217,.3); }
+    .vision-steps { display:grid; grid-template-columns:1fr 1fr; gap:0; margin-top:45px; border-top:1px solid var(--slate); }
     .vision-step { padding:26px 28px 0 0; }
-    .vision-step + .vision-step { border-left:1px solid rgba(186,203,217,.3); padding-left:32px; }
+    .vision-step + .vision-step { border-left:1px solid var(--slate); padding-left:32px; }
     .vision-step h3 { color:var(--grey); font-size:1.1rem; margin:0 0 10px; }
     .vision-step p { margin:0; font-size:.95rem; }
     .contact { padding:100px 0; background:var(--grey); }
@@ -90,7 +93,7 @@
     html[data-theme="light"] .theme-toggle:hover { background:var(--warp); }
     html[data-theme="light"] .hero { background:var(--grey); color:var(--navy); }
     html[data-theme="light"] .hero p, html[data-theme="light"] .eyebrow { color:var(--slate); }
-    html[data-theme="light"] .hero-art::before { border-color:rgba(49,82,116,.25); }
+    html[data-theme="light"] .hero-art::before { border-color:var(--slate); }
     html[data-theme="light"] .button-light { background:var(--navy); color:var(--grey); }
     html[data-theme="light"] .button-light:hover { background:var(--harbor); }
     html[data-theme="light"] .button-outline { color:var(--navy); border-color:var(--slate); }
@@ -98,11 +101,11 @@
     html[data-theme="light"] .vision { background:var(--warp); color:var(--navy); }
     html[data-theme="light"] .vision .section-label, html[data-theme="light"] .vision p { color:var(--slate); }
     html[data-theme="light"] .vision-step h3 { color:var(--navy); }
-    html[data-theme="light"] .vision-steps, html[data-theme="light"] .vision-step + .vision-step { border-color:rgba(49,82,116,.3); }
+    html[data-theme="light"] .vision-steps, html[data-theme="light"] .vision-step + .vision-step { border-color:var(--slate); }
     html[data-theme="light"] footer { background:var(--warp); color:var(--slate); }
     html[data-theme="light"] .footer strong { color:var(--navy); }
     html[data-theme="light"] a:focus-visible, html[data-theme="light"] button:focus-visible { outline-color:var(--navy); }
-    @media(max-width:760px) { .wrap { width:min(100% - 36px,1180px); } .nav { padding:14px 0; align-items:flex-start; } .identity img { width:46px;height:46px; } .identity span { font-size:16px; } .navlinks { gap:12px 18px; justify-content:flex-end; } .navlinks .nav-cta { padding:5px 10px; } .hero-grid { min-height:auto; grid-template-columns:1fr; padding:68px 0 55px; gap:30px; } .hero-art img { width:min(75%,320px); } .hero-art::before { width:min(85%,350px); } .intro-inner,.split,.product-panel { grid-template-columns:1fr; gap:20px; } section.content { padding:72px 0; } .vision-steps { grid-template-columns:1fr; } .vision-step + .vision-step { border-left:0; border-top:1px solid rgba(186,203,217,.3); margin-top:25px; padding:25px 0 0; } .contact { padding:72px 0; } .contact-inner { align-items:flex-start; flex-direction:column; } }
+    @media(max-width:760px) { .wrap { width:min(100% - 36px,1180px); } .nav { padding:14px 0; align-items:flex-start; } .identity img { width:46px;height:46px; } .identity span { font-size:16px; } .navlinks { gap:12px 18px; justify-content:flex-end; } .navlinks .nav-cta { padding:5px 10px; } .hero-grid { min-height:auto; grid-template-columns:1fr; padding:68px 0 55px; gap:30px; } .hero-art img { width:min(75%,320px); } .hero-art::before { width:min(85%,350px); } .intro-inner,.split,.product-panel { grid-template-columns:1fr; gap:20px; } section.content { padding:72px 0; } .vision-steps { grid-template-columns:1fr; } .vision-step + .vision-step { border-left:0; border-top:1px solid var(--slate); margin-top:25px; padding:25px 0 0; } .contact { padding:72px 0; } .contact-inner { align-items:flex-start; flex-direction:column; } }
     @media(max-width:760px) {
       /* A fixed, non-interactive crop of the left half of the approved logo. */
       body::before, body::after { content:""; position:fixed; right:0; top:25vh; top:25svh; height:50vh; height:50svh; width:25vh; width:25svh; background-position:left center; background-size:auto 100%; background-repeat:no-repeat; opacity:.08; pointer-events:none; z-index:1; }
@@ -118,21 +121,21 @@
   <header class="topbar">
     <div class="wrap nav">
       <a class="identity" href="#top" aria-label="Yggdrasi home"><img src="public/assets/brand/yggdrasi-dark.svg" data-theme-logo alt=""><span>YGGDRASI</span></a>
-      <nav class="navlinks" aria-label="Main navigation"><a href="#about">About</a><a href="#regobligation">RegObligation</a><a href="#vision">Vision</a><a class="nav-cta" href="#contact">Get in touch</a><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme" hidden>Light mode</button></nav>
+      <nav class="navlinks" aria-label="Main navigation"><a href="#about">About</a><a href="#regobligation">RegObligation</a><a href="#vision">Vision</a><a class="nav-cta" href="#contact">Start a conversation</a><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme" hidden>Light mode</button></nav>
     </div>
   </header>
   <main id="main">
     <section id="top" class="hero" aria-labelledby="hero-title">
       <div class="wrap hero-grid">
-        <div><div class="eyebrow">Adrian Lin · Founder, Yggdrasi</div><h1 id="hero-title">A clearer path through complexity.</h1><p>After two decades working across risk, audit and governance, I am building Yggdrasi to help GRC professionals make sense of complexity, starting with regulatory obligations.</p><div class="hero-actions"><a class="button button-light" href="#regobligation">Explore RegObligation</a><a class="button button-outline" href="#about">The story behind Yggdrasi</a></div></div>
+        <div><div class="eyebrow">Building the future of AI-enabled GRC</div><h1 id="hero-title">Professional judgement, supported by AI.</h1><p>Yggdrasi is building towards an AI-enabled GRC platform for a profession where decisions carry accountability. Our vision is to help practitioners navigate complex work, with their expertise and judgement at the centre.</p><div class="hero-actions"><a class="button button-light" href="#contact">Start a conversation</a><a class="button button-outline" href="#about">The story behind Yggdrasi</a></div></div>
         <div class="hero-art"><img src="public/assets/brand/yggdrasi-dark.svg" data-theme-logo alt="Yggdrasi tree and circuit logo" width="470" height="470"></div>
       </div>
     </section>
-    <div class="intro"><div class="wrap intro-inner"><div class="section-label">A considered beginning</div><p>Good decisions begin with understanding how obligations, people and processes connect.</p></div></div>
-    <section id="about" class="content founder"><div class="wrap split"><div><div class="section-label">Behind Yggdrasi</div><h2>Built from a vision for better-connected GRC.</h2></div><div class="body-copy"><p>I'm Adrian Lin, founder of Yggdrasi. Over 20 years across risk advisory, internal audit and operational risk, I have seen the work that goes into making complex requirements manageable.</p><p>As Head of OTCR Systems at Standard Chartered, I led a GRC platform serving users across more than 40 countries. I hold the Certified Internal Auditor (CIA) and Certified Information Systems Auditor (CISA) qualifications.</p><p class="founder-note">I believe AI should strengthen GRC experts' work, with people making the final call. RegObligation is the first step in that journey.</p></div></div></section>
-    <section id="regobligation" class="content product"><div class="wrap"><div class="product-header"><div><div class="section-label">The first product</div><h2>Introducing RegObligation.</h2></div><span class="tag">The first step</span></div><div class="product-panel"><div><div class="mini-label">A place to begin</div><h3>Bring clarity to regulatory obligations.</h3></div><div><p>RegObligation is the first product in the Yggdrasi vision. It is designed to help teams review a regulatory circular, identify potentially relevant processes and controls, and prepare a shortlist for subject-matter experts.</p><p>Reviewers remain responsible for confirming, amending or rejecting the suggested connections.</p></div></div></div></section>
-    <section id="vision" class="content vision"><div class="wrap split"><div><div class="section-label">Looking ahead</div><h2>One beginning. A wider ambition.</h2></div><div><p class="body-copy">The roadmap extends beyond a single product: the intention is to build toward a broader GRC platform, one considered step at a time.</p><div class="vision-steps"><div class="vision-step"><h3>Starting point</h3><p>RegObligation is the first product in that journey.</p></div><div class="vision-step"><h3>Future direction</h3><p>A connected platform spanning a wider range of GRC needs is planned for the future.</p></div></div></div></div></section>
-    <section id="contact" class="contact"><div class="wrap contact-inner"><div><div class="section-label">Start a conversation</div><h2>Interested in where this is going?</h2></div><a class="button button-navy" href="mailto:contact.us@yggdrasi.com?subject=Yggdrasi%20enquiry">Get in touch</a></div></section>
+    <div class="intro"><div class="wrap intro-inner"><div class="section-label">Our vision</div><p>AI prepares. Professionals decide. Platform remembers.</p></div></div>
+    <section id="about" class="content founder"><div class="wrap split"><div><div class="section-label">The story behind Yggdrasi</div><h2>A practitioner's perspective.</h2></div><div class="body-copy"><p>After more than 20 years working across risk advisory, internal audit and operational risk, Adrian Lin founded Yggdrasi with a clear ambition: to build an AI-enabled platform that meets the demands of risk, compliance, assurance and audit professionals. His experience informs an approach centred on the work practitioners do and the judgement their responsibilities require.</p><blockquote class="founder-note">“I started Yggdrasi because I believe governance, risk and compliance work can be effective without being painful. AI gives us an opportunity to build tools that support GRC practitioners in the way they work.”<br><cite>Adrian Lin, Founder</cite></blockquote></div></div></section>
+    <section id="regobligation" class="content product"><div class="wrap"><div class="product-header"><div><div class="section-label">The flagship product</div><h2>Introducing RegObligation.</h2></div><span class="tag">The first step</span></div><div class="product-panel"><div><div class="mini-label">A place to begin</div><h3>Details coming soon.</h3></div><div><p>RegObligation is Yggdrasi's flagship starting point and the first step towards our wider platform vision.</p></div></div></div></section>
+    <section id="vision" class="content vision"><div class="wrap split"><div><div class="section-label">Looking ahead</div><h2>One beginning.<br>A wider ambition.</h2></div><div><p class="body-copy">Yggdrasi is building towards an AI-enabled GRC platform. Our vision is to support the groundwork while professionals make the decisions their responsibilities require.</p><div class="vision-steps"><div class="vision-step"><h3>Starting point</h3><p>RegObligation is the flagship starting point.</p></div><div class="vision-step"><h3>Future direction</h3><p>A wider platform vision for risk, compliance, assurance and audit.</p></div></div></div></div></section>
+    <section id="contact" class="contact"><div class="wrap contact-inner"><div><div class="section-label">Start a conversation</div><h2>Interested in where this is going?</h2><p>We welcome conversations about investment, demonstrations, potential pilots and other ways to engage.</p></div><a class="button button-navy" href="mailto:contact.us@yggdrasi.com?subject=Yggdrasi%20enquiry">Start a conversation</a></div></section>
   </main>
   <footer><div class="wrap footer"><div><strong>YGGDRASI</strong><br>Adrish Holdings Pte Ltd · UEN 202631108D</div><div>Governance, risk and compliance, considered together.<br>Yggdrasi does not provide legal advice, statutory certification or regulatory compliance endorsements.</div></div></footer>
   <script>
@@ -146,7 +149,9 @@
         logos.forEach((logo) => { logo.src = `public/assets/brand/yggdrasi-${light ? 'light' : 'dark'}.svg`; });
         button.textContent = light ? 'Dark mode' : 'Light mode';
         button.setAttribute('aria-label', light ? 'Switch to dark theme' : 'Switch to light theme');
-        themeColor.setAttribute('content', light ? '#ECEBE8' : '#0B1D36');
+        const palette = getComputedStyle(document.documentElement);
+        const themeValue = palette.getPropertyValue(light ? '--ygg-soft-grey' : '--ygg-classic-navy').trim();
+        themeColor.setAttribute('content', themeValue || (light ? '#ECEBE8' : '#0B1D36'));
       };
       applyTheme(document.documentElement.dataset.theme);
       button.hidden = false;
