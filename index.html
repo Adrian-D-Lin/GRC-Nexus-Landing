@@ -87,10 +87,10 @@
     footer { background:var(--harbor); color:var(--pale); font-size:13px; }
     .footer { padding:34px 0; display:flex; justify-content:space-between; gap:24px; flex-wrap:wrap; }
     .footer strong { color:var(--grey); letter-spacing:.06em; }
-    html[data-theme="light"] .topbar { background:var(--grey); color:var(--navy); border-color:var(--line); }
-    html[data-theme="light"] .navlinks a { color:var(--navy); }
-    html[data-theme="light"] .navlinks .nav-cta, html[data-theme="light"] .theme-toggle { border-color:var(--slate); color:var(--navy); }
-    html[data-theme="light"] .theme-toggle:hover { background:var(--warp); }
+    html[data-theme="light"] .topbar { background:var(--harbor); color:var(--grey); border-color:var(--pale); }
+    html[data-theme="light"] .navlinks a { color:var(--grey); }
+    html[data-theme="light"] .navlinks .nav-cta, html[data-theme="light"] .theme-toggle { border-color:var(--pale); color:var(--grey); }
+    html[data-theme="light"] .theme-toggle:hover { background:var(--navy); }
     html[data-theme="light"] .hero { background:var(--grey); color:var(--navy); }
     html[data-theme="light"] .hero p, html[data-theme="light"] .eyebrow { color:var(--slate); }
     html[data-theme="light"] .hero-art::before { border-color:var(--slate); }
@@ -102,9 +102,10 @@
     html[data-theme="light"] .vision .section-label, html[data-theme="light"] .vision p { color:var(--slate); }
     html[data-theme="light"] .vision-step h3 { color:var(--navy); }
     html[data-theme="light"] .vision-steps, html[data-theme="light"] .vision-step + .vision-step { border-color:var(--slate); }
-    html[data-theme="light"] footer { background:var(--warp); color:var(--slate); }
-    html[data-theme="light"] .footer strong { color:var(--navy); }
+    html[data-theme="light"] footer { background:var(--harbor); color:var(--pale); }
+    html[data-theme="light"] .footer strong { color:var(--grey); }
     html[data-theme="light"] a:focus-visible, html[data-theme="light"] button:focus-visible { outline-color:var(--navy); }
+    html[data-theme="light"] .topbar a:focus-visible, html[data-theme="light"] .topbar button:focus-visible { outline-color:var(--grey); }
     @media(max-width:760px) { .wrap { width:min(100% - 36px,1180px); } .nav { padding:14px 0; align-items:flex-start; } .identity img { width:46px;height:46px; } .identity span { font-size:16px; } .navlinks { gap:12px 18px; justify-content:flex-end; } .navlinks .nav-cta { padding:5px 10px; } .hero-grid { min-height:auto; grid-template-columns:1fr; padding:68px 0 55px; gap:30px; } .hero-art img { width:min(75%,320px); } .hero-art::before { width:min(85%,350px); } .intro-inner,.split,.product-panel { grid-template-columns:1fr; gap:20px; } section.content { padding:72px 0; } .vision-steps { grid-template-columns:1fr; } .vision-step + .vision-step { border-left:0; border-top:1px solid var(--slate); margin-top:25px; padding:25px 0 0; } .contact { padding:72px 0; } .contact-inner { align-items:flex-start; flex-direction:column; } }
     @media(max-width:760px) {
       /* A fixed, non-interactive crop of the left half of the approved logo. */
@@ -120,7 +121,7 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="topbar">
     <div class="wrap nav">
-      <a class="identity" href="#top" aria-label="Yggdrasi home"><img src="public/assets/brand/yggdrasi-dark.svg" data-theme-logo alt=""><span>YGGDRASI</span></a>
+      <a class="identity" href="#top" aria-label="Yggdrasi home"><img src="public/assets/brand/yggdrasi-dark.svg" alt=""><span>YGGDRASI</span></a>
       <nav class="navlinks" aria-label="Main navigation"><a href="#about">About</a><a href="#regobligation">RegObligation</a><a href="#vision">Vision</a><a class="nav-cta" href="#contact">Start a conversation</a><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme" hidden>Light mode</button></nav>
     </div>
   </header>
